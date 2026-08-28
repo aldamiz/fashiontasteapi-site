@@ -1,0 +1,1 @@
+fashiontasteapi static brochure archive
